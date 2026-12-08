@@ -1,0 +1,7 @@
+build/
+*.hex
+*.elf
+*.DSN.bak
+*.PWI
+Backup Of *
+Last Loaded *
